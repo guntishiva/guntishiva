@@ -71,7 +71,7 @@ I am passionate about building real-world applications, learning new technologie
 ## 📫 Connect With Me
 - **GitHub:** https://github.com/guntishiva  
 - **LinkedIn:** https://www.linkedin.com/in/gunti-shivamani  
-- **Email:** yourmail@example.com
+- **Email:** shivamanigunti@gmail.com
 
 ---
 
